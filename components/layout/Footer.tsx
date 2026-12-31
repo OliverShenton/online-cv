@@ -1,12 +1,11 @@
 // Imports
 
-import { FaGithub, FaLinkedinIn, FaRegCheckCircle } from "react-icons/fa";
+import { FaRegCheckCircle } from "react-icons/fa";
 import Logo from "../ui/Logo";
 import Hr from "./Hr";
 import Link from "next/link";
 import { TfiLocationPin } from "react-icons/tfi";
 import { MdOutlineEmail } from "react-icons/md";
-import { GoArrowUpRight } from "react-icons/go";
 import { navItemsFooter } from "@/data/navs";
 
 // Styles

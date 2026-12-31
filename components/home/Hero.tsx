@@ -9,9 +9,10 @@ const headerCSS = "text-7xl font-bold";
 const Hero = () => {
   return (
     <Section
-      id="hero"
+      id="home-hero"
       className="homepageHeroRadialGradientBackground homepageHeroGridBackground"
       title="01 / INTRODUCTION"
+      underline
       background="dark">
       {/* Introduction & CTA */}
       <div className="flex flex-col md:flex-row items-center gap-16">
